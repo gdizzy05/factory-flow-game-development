@@ -1,0 +1,15 @@
+FACTORY FLOW - NEW TILE ICONS (Block 3B)
+Files: ff_conveyor.png  ff_junction.png  ff_destination.png  ff_package.png   (+ icons_preview.png = mock board)
+
+1. In your GDevelop project folder, open the assets folder.
+2. COPY your current ff_conveyor / ff_junction / ff_destination / ff_package PNGs somewhere safe first (they are your originals; I have never seen them).
+3. Copy these four new PNGs into assets, overwriting the old ones. The names already match what the project uses.
+4. Open Factory_Flow_Claude_v4_block3.json in GDevelop. If you still see old pictures, close and re-open the project.
+5. Do NOT resize the four sprites in the scene editor. The game reads those editor sizes at start-up
+   (conveyor 119x51, junction 72x58, destination 72x58, package 65x60) and stretches the PNG to fit.
+   The new PNGs have the same shapes, so nothing is distorted.
+Roll back: put your original PNGs back.
+
+What the code draws on top of these icons (so the icons leave room for it):
+- conveyor: moving white chevrons.  junction: white direction arrow + pulsing ring.
+- destination: coloured circle pad underneath + colour badge top-right.  package: coloured halo underneath + colour badge top-right.
