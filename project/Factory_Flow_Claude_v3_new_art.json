@@ -1,0 +1,955 @@
+{
+  "firstLayout": "",
+  "gdVersion": {
+    "build": 288,
+    "major": 5,
+    "minor": 6,
+    "revision": 0
+  },
+  "initialGDVersion": "5.6.288",
+  "properties": {
+    "adaptGameResolutionAtRuntime": true,
+    "antialiasingMode": "MSAA",
+    "antialisingEnabledOnMobile": true,
+    "folderProject": false,
+    "orientation": "portrait",
+    "packageName": "com.example.gamename",
+    "pixelsRounding": false,
+    "projectUuid": "ef37aebe-1f11-44ed-bf09-b65e584f66ca",
+    "scaleMode": "linear",
+    "sizeOnStartupMode": "adaptWidth",
+    "templateSlug": "",
+    "version": "1.0.0",
+    "name": "Factory_Flow_Claude",
+    "description": "",
+    "author": "",
+    "windowWidth": 720,
+    "windowHeight": 1280,
+    "latestCompilationDirectory": "",
+    "maxFPS": 60,
+    "minFPS": 20,
+    "verticalSync": false,
+    "platformSpecificAssets": {
+      "android-icon-144": "",
+      "android-icon-192": "",
+      "android-icon-36": "",
+      "android-icon-48": "",
+      "android-icon-72": "",
+      "android-icon-96": "",
+      "android-windowSplashScreenAnimatedIcon": "",
+      "desktop-icon-512": "",
+      "ios-icon-100": "",
+      "ios-icon-1024": "",
+      "ios-icon-114": "",
+      "ios-icon-120": "",
+      "ios-icon-144": "",
+      "ios-icon-152": "",
+      "ios-icon-167": "",
+      "ios-icon-180": "",
+      "ios-icon-20": "",
+      "ios-icon-29": "",
+      "ios-icon-40": "",
+      "ios-icon-50": "",
+      "ios-icon-57": "",
+      "ios-icon-58": "",
+      "ios-icon-60": "",
+      "ios-icon-72": "",
+      "ios-icon-76": "",
+      "ios-icon-80": "",
+      "ios-icon-87": ""
+    },
+    "loadingScreen": {
+      "backgroundColor": 0,
+      "backgroundFadeInDuration": 0.2,
+      "backgroundImageResourceName": "",
+      "gdevelopLogoStyle": "light",
+      "logoAndProgressFadeInDuration": 0.2,
+      "logoAndProgressLogoFadeInDelay": 0,
+      "minDuration": 1.5,
+      "progressBarColor": 16777215,
+      "progressBarHeight": 20,
+      "progressBarMaxWidth": 200,
+      "progressBarMinWidth": 40,
+      "progressBarWidthPercent": 30,
+      "showGDevelopSplash": true,
+      "showProgressBar": true
+    },
+    "watermark": {
+      "placement": "bottom-left",
+      "showWatermark": true
+    },
+    "authorIds": [],
+    "authorUsernames": [],
+    "categories": [],
+    "playableDevices": [],
+    "extensionProperties": [],
+    "platforms": [
+      {
+        "name": "GDevelop JS platform"
+      }
+    ],
+    "currentPlatform": "GDevelop JS platform"
+  },
+  "resources": {
+    "resources": [
+      {
+        "file": "assets/NewSprite.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "destination_green.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "destination_green.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "junction_orange.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "junction_orange.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "conveyor_grey.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "conveyor_grey.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/conveyor_grey.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/conveyor_grey.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/destination_green.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/destination_green.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/junction_orange.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/junction_orange.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/NewSprite.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/NewSprite2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/NewSprite3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ff_package.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/ff_package.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ff_conveyor.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/ff_conveyor.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ff_junction.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/ff_junction.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ff_destination.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/ff_destination.png",
+        "smoothed": true,
+        "userAdded": false
+      }
+    ]
+  },
+  "objects": [],
+  "objectsFolderStructure": {
+    "folderName": "__ROOT"
+  },
+  "objectsGroups": [],
+  "variables": [],
+  "layouts": [
+    {
+      "b": 255,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "game",
+      "name": "game",
+      "r": 247,
+      "renderer3DWorldScale": 100,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": true,
+      "title": "",
+      "v": 249,
+      "uiSettings": {
+        "grid": true,
+        "gridType": "rectangular",
+        "gridWidth": 120,
+        "gridHeight": 120,
+        "gridDepth": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridOffsetZ": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": true,
+        "zoomFactor": 0.3010461197182461,
+        "windowMask": true,
+        "selectedLayer": "",
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
+      },
+      "objectsGroups": [],
+      "variables": [],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 58,
+          "keepRatio": true,
+          "layer": "",
+          "name": "destination",
+          "persistentUuid": "c9e037e6-b74f-4149-a3a1-00a87b8145a6",
+          "width": 72.2769230769,
+          "x": 300,
+          "y": 780,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 57.7777777778,
+          "keepRatio": true,
+          "layer": "",
+          "name": "junction",
+          "persistentUuid": "ef548d73-9090-4a62-bca6-242dcb9abd81",
+          "width": 72,
+          "x": 320,
+          "y": 660,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 60,
+          "keepRatio": true,
+          "layer": "",
+          "name": "package",
+          "persistentUuid": "4f78c925-3022-435e-9410-bca61c4f8e80",
+          "width": 65.1162790698,
+          "x": 60,
+          "y": 660,
+          "zOrder": 5,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 51,
+          "keepRatio": true,
+          "layer": "",
+          "name": "conveyor",
+          "persistentUuid": "9c61f32b-75ea-479b-8264-ae82ecbb49ce",
+          "width": 119,
+          "x": 180,
+          "y": 660,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        }
+      ],
+      "objects": [
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "package",
+          "persistentUuid": "83d23800-50bd-4060-ba12-7738a1cce8d4",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/ff_package.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 560,
+                            "y": 0
+                          },
+                          {
+                            "x": 560,
+                            "y": 516
+                          },
+                          {
+                            "x": 0,
+                            "y": 516
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "destination",
+          "persistentUuid": "9ad07a09-661f-4a41-b461-30331f6762de",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/ff_destination.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 648,
+                            "y": 0
+                          },
+                          {
+                            "x": 648,
+                            "y": 520
+                          },
+                          {
+                            "x": 0,
+                            "y": 520
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "junction",
+          "persistentUuid": "1ebdf23d-b22d-4f04-b577-0b90e3126dfc",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "dir",
+              "persistentUuid": "50bd5ca1-c9da-432f-bf86-0c05a19126cf",
+              "type": "number",
+              "value": 1
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/ff_junction.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 648,
+                            "y": 0
+                          },
+                          {
+                            "x": 648,
+                            "y": 520
+                          },
+                          {
+                            "x": 0,
+                            "y": 520
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "conveyor",
+          "persistentUuid": "c3b78f58-8f02-4946-baf7-626c5bbc72e1",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "dir",
+              "persistentUuid": "78646791-6430-4da1-b526-a10ba863c706",
+              "type": "number",
+              "value": 0
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/ff_conveyor.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 1204,
+                            "y": 0
+                          },
+                          {
+                            "x": 1204,
+                            "y": 516
+                          },
+                          {
+                            "x": 0,
+                            "y": 516
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "name": "gfxBg",
+          "persistentUuid": "ac84400e-9124-4597-b9c2-4410331c5f96",
+          "type": "PrimitiveDrawing::Drawer",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "fillColor": "255;255;255",
+          "outlineColor": "0;0;0",
+          "fillOpacity": 255,
+          "outlineOpacity": 255,
+          "outlineSize": 0,
+          "absoluteCoordinates": true,
+          "clearBetweenFrames": false,
+          "antialiasing": "medium"
+        },
+        {
+          "assetStoreId": "",
+          "name": "gfxGears",
+          "persistentUuid": "d590bc94-19aa-4522-9db6-f03d7ec83eb0",
+          "type": "PrimitiveDrawing::Drawer",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "fillColor": "255;255;255",
+          "outlineColor": "0;0;0",
+          "fillOpacity": 255,
+          "outlineOpacity": 255,
+          "outlineSize": 0,
+          "absoluteCoordinates": true,
+          "clearBetweenFrames": false,
+          "antialiasing": "medium"
+        },
+        {
+          "assetStoreId": "",
+          "name": "gfxBoard",
+          "persistentUuid": "fee00e12-bd14-4740-aba2-01eef6379466",
+          "type": "PrimitiveDrawing::Drawer",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "fillColor": "255;255;255",
+          "outlineColor": "0;0;0",
+          "fillOpacity": 255,
+          "outlineOpacity": 255,
+          "outlineSize": 0,
+          "absoluteCoordinates": true,
+          "clearBetweenFrames": false,
+          "antialiasing": "medium"
+        },
+        {
+          "assetStoreId": "",
+          "name": "gfxOver",
+          "persistentUuid": "30098f88-ce4c-4e2d-8f60-7ae74d5ecb0f",
+          "type": "PrimitiveDrawing::Drawer",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "fillColor": "255;255;255",
+          "outlineColor": "0;0;0",
+          "fillOpacity": 255,
+          "outlineOpacity": 255,
+          "outlineSize": 0,
+          "absoluteCoordinates": true,
+          "clearBetweenFrames": false,
+          "antialiasing": "medium"
+        },
+        {
+          "assetStoreId": "",
+          "name": "gfxTop",
+          "persistentUuid": "52079bad-4c1d-49b3-a712-0e45bb9d793f",
+          "type": "PrimitiveDrawing::Drawer",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "fillColor": "255;255;255",
+          "outlineColor": "0;0;0",
+          "fillOpacity": 255,
+          "outlineOpacity": 255,
+          "outlineSize": 0,
+          "absoluteCoordinates": true,
+          "clearBetweenFrames": false,
+          "antialiasing": "medium"
+        },
+        {
+          "assetStoreId": "",
+          "name": "gfxFx",
+          "persistentUuid": "01812e7a-cf22-4ed4-819c-fdf8304d6c10",
+          "type": "PrimitiveDrawing::Drawer",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "fillColor": "255;255;255",
+          "outlineColor": "0;0;0",
+          "fillOpacity": 255,
+          "outlineOpacity": 255,
+          "outlineSize": 0,
+          "absoluteCoordinates": true,
+          "clearBetweenFrames": false,
+          "antialiasing": "medium"
+        },
+        {
+          "assetStoreId": "",
+          "name": "gfxUi",
+          "persistentUuid": "7f937e39-5bc7-4354-99d8-cef0ba6064ed",
+          "type": "PrimitiveDrawing::Drawer",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "fillColor": "255;255;255",
+          "outlineColor": "0;0;0",
+          "fillOpacity": 255,
+          "outlineOpacity": 255,
+          "outlineSize": 0,
+          "absoluteCoordinates": true,
+          "clearBetweenFrames": false,
+          "antialiasing": "medium"
+        },
+        {
+          "assetStoreId": "",
+          "name": "uiText",
+          "persistentUuid": "09eadfdb-6fe5-4f7a-a1c4-e0804a1a822f",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "",
+          "font": "",
+          "characterSize": 40,
+          "content": {
+            "bold": true,
+            "characterSize": 40,
+            "color": "255;255;255",
+            "font": "",
+            "isOutlineEnabled": true,
+            "italic": false,
+            "lineHeight": 0,
+            "outlineColor": "28;32;70",
+            "outlineThickness": 5,
+            "isShadowEnabled": false,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "text": "",
+            "textAlignment": "center",
+            "underlined": false,
+            "verticalTextAlignment": "top"
+          }
+        }
+      ],
+      "objectsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "objectName": "package"
+          },
+          {
+            "folderName": "NewFolder"
+          },
+          {
+            "objectName": "destination"
+          },
+          {
+            "objectName": "junction"
+          },
+          {
+            "objectName": "conveyor"
+          },
+          {
+            "objectName": "gfxBg"
+          },
+          {
+            "objectName": "gfxGears"
+          },
+          {
+            "objectName": "gfxBoard"
+          },
+          {
+            "objectName": "gfxOver"
+          },
+          {
+            "objectName": "gfxTop"
+          },
+          {
+            "objectName": "gfxFx"
+          },
+          {
+            "objectName": "gfxUi"
+          },
+          {
+            "objectName": "uiText"
+          }
+        ]
+      },
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::JsCode",
+          "disabled": false,
+          "folded": false,
+          "inlineCode": "// ============================================================\n// FACTORY FLOW - EVENT 1: LEVELS (settings, 1000-level generator, route simulator)\n// Pure logic. No graphics here. Runs once.\n// ============================================================\nif (!runtimeScene.ff) runtimeScene.ff = {};\nconst ff = runtimeScene.ff;\nif (ff.defLevels) return;\nff.defLevels = true;\n\n// ---------- Settings you can tweak ----------\nconst cfg = ff.cfg = {\n  TOTAL_LEVELS: 1000,\n  UNLOCK_ALL: true,        // true = every level is playable (for testing). Set false for release.\n  STEP_SECONDS: 0.42,      // seconds a package takes to cross one tile\n  START_COINS: 50,\n  HINT_COST: 10,\n  SAVE_KEY: \"factoryflow.save.v2\",\n};\nconst DX = ff.DX = [1, 0, -1, 0];   // 0=Right 1=Down 2=Left 3=Up\nconst DY = ff.DY = [0, 1, 0, -1];\n\n// Package / destination colours (id -> [r,g,b]) and symbol so colours are never the only clue.\nff.PALETTE = [[52,132,250],[236,64,80],[255,196,36],[52,196,96],[168,92,236],[255,136,40]];\nff.SYMBOLS = [\"circle\",\"square\",\"triangle\",\"diamond\",\"star\",\"hex\"];\nff.WORLDS = [\n  { name: \"Sunny Start\",    top:[120,200,255], bot:[255,236,170], board:[44,92,168],  accent:[255,200,40] },\n  { name: \"Candy Works\",    top:[255,150,200], bot:[255,226,240], board:[170,60,140], accent:[255,230,90] },\n  { name: \"Ocean Docks\",    top:[40,150,220],  bot:[150,240,235], board:[18,80,140],  accent:[255,170,60] },\n  { name: \"Lava Forge\",     top:[120,30,40],   bot:[255,140,60],  board:[70,30,34],   accent:[255,210,60] },\n  { name: \"Frost Plant\",    top:[150,200,255], bot:[240,250,255], board:[70,110,190], accent:[120,240,255] },\n  { name: \"Jungle Mill\",    top:[40,140,80],   bot:[190,240,120], board:[26,90,60],   accent:[255,210,70] },\n  { name: \"Neon Night\",     top:[30,20,90],    bot:[120,50,190],  board:[24,16,70],   accent:[80,255,220] },\n  { name: \"Desert Depot\",   top:[255,170,90],  bot:[255,232,170], board:[150,90,40],  accent:[90,200,255] },\n  { name: \"Sky Port\",       top:[90,150,255],  bot:[220,235,255], board:[50,80,170],  accent:[255,150,200] },\n  { name: \"Golden Factory\", top:[200,140,30],  bot:[255,240,150], board:[110,70,20],  accent:[255,255,255] },\n];\nff.worldOf = (n) => Math.min(ff.WORLDS.length - 1, Math.floor((n - 1) / 100));\n\n// ---------- Seeded random numbers (same level number = same level, forever) ----------\nfunction makeRng(seed) {\n  let a = seed >>> 0;\n  const f = function () {\n    a = (a + 0x6D2B79F5) >>> 0;\n    let t = a;\n    t = Math.imul(t ^ (t >>> 15), t | 1);\n    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);\n    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;\n  };\n  f.int = (n) => Math.floor(f() * n);\n  f.pick = (arr) => arr[Math.floor(f() * arr.length)];\n  return f;\n}\n\n// ---------- Difficulty curve ----------\nfunction paramsFor(n) {\n  const size = n <= 10 ? [4, 5] : n <= 40 ? [5, 6] : n <= 100 ? [5, 7] : n <= 250 ? [6, 7] : n <= 450 ? [6, 8] : n <= 700 ? [7, 8] : [7, 9];\n  const cells = size[0] * size[1];\n  let np = Math.min(6, 1 + Math.floor(Math.sqrt(n - 1) / 5.5));\n  const Lmin = Math.min(3 + Math.floor(n / 70), 9);\n  let Lmax = Lmin + 2 + Math.floor(n / 45);\n  Lmax = Math.min(Lmax, 14);\n  const share = Math.floor(cells * 0.42 / np);\n  Lmax = Math.max(3, Math.min(Lmax, share));\n  const lmin = Math.min(Lmin, Lmax);\n  return {\n    cols: size[0], rows: size[1], np: np, Lmin: lmin, Lmax: Lmax,\n    pBranch: Math.min(0.92, 0.4 + n / 1400),\n    pThrough: Math.min(0.45, 0.08 + n / 2600),\n    decoys: Math.min(10, Math.floor(n / 90)),\n    obstacles: Math.min(9, Math.floor(n / 70)),\n    coins: 1 + (n % 3),\n    keepSolved: n > 120 ? 0.12 : 0,       // chance a junction already points the right way (a trap)\n    tapSlack: n < 40 ? null : Math.max(2, 5 - Math.floor(n / 250)),\n  };\n}\n\nfunction emptyGrid(cols, rows) {\n  const g = [];\n  for (let r = 0; r < rows; r++) g.push(new Array(cols).fill(null));\n  return g;\n}\n\n// ---------- Handmade tutorial level 1 (same route as your original prototype) ----------\nfunction level1() {\n  const L = { n: 1, cols: 4, rows: 5, world: 0, grid: emptyGrid(4, 5), packages: [], junctions: [], coins: [] };\n  L.grid[2][0] = { t: \"conveyor\", dir: 0 };\n  L.grid[2][1] = { t: \"conveyor\", dir: 0 };\n  const j = { t: \"junction\", dir: 0, sol: 1 }; L.grid[2][2] = j; L.junctions.push({ c: 2, r: 2, cell: j });\n  L.grid[3][2] = { t: \"destination\", colour: 0 };\n  L.packages.push({ c: 0, r: 2, colour: 0 });\n  L.minTaps = 1; L.tapLimit = null; L.hint = \"Tap the junction to turn it, then press GO!\";\n  return L;\n}\n\n// ---------- Procedural generator ----------\nfunction tryGenerate(n, seed, p) {\n  const rng = makeRng(seed);\n  const cols = p.cols, rows = p.rows;\n  const grid = emptyGrid(cols, rows);\n  const inb = (c, r) => c >= 0 && c < cols && r >= 0 && r < rows;\n  const palette = [0, 1, 2, 3, 4, 5];\n  // shuffle palette\n  for (let i = palette.length - 1; i > 0; i--) { const j = rng.int(i + 1); const t = palette[i]; palette[i] = palette[j]; palette[j] = t; }\n  const L = { n: n, cols: cols, rows: rows, world: ff.worldOf(n), grid: grid, packages: [], junctions: [], coins: [] };\n  const paths = [];\n\n  // 1) one self-avoiding route per package\n  for (let k = 0; k < p.np; k++) {\n    let path = null;\n    for (let attempt = 0; attempt < 60 && !path; attempt++) {\n      const free = [];\n      for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) if (!grid[r][c]) {\n        const edge = c === 0 || r === 0 || c === cols - 1 || r === rows - 1;\n        free.push([c, r]); if (edge) { free.push([c, r]); free.push([c, r]); }\n      }\n      if (!free.length) break;\n      const s = rng.pick(free);\n      const want = p.Lmin + rng.int(p.Lmax - p.Lmin + 1);\n      const cand = [{ c: s[0], r: s[1] }]; const seen = {}; seen[s[1] * cols + s[0]] = 1;\n      let last = -1;\n      while (cand.length < want) {\n        const cur = cand[cand.length - 1]; const opts = [];\n        for (let d = 0; d < 4; d++) {\n          const nc = cur.c + DX[d], nr = cur.r + DY[d];\n          if (!inb(nc, nr) || grid[nr][nc] || seen[nr * cols + nc]) continue;\n          const w = d === last ? 2 : 1;\n          for (let i = 0; i < w; i++) opts.push(d);\n        }\n        if (!opts.length) break;\n        const d = rng.pick(opts); last = d;\n        cand.push({ c: cur.c + DX[d], r: cur.r + DY[d] }); seen[(cur.r + DY[d]) * cols + cur.c + DX[d]] = 1;\n      }\n      if (cand.length >= Math.max(3, p.Lmin)) path = cand;\n    }\n    if (!path) return null;\n    paths.push(path);\n    for (const q of path) grid[q.r][q.c] = { t: \"reserved\" };\n  }\n\n  // 2) turn routes into tiles\n  const colourOf = [];\n  for (let k = 0; k < p.np; k++) colourOf.push(palette[k % palette.length]);\n  paths.forEach((path, k) => {\n    const dirs = [];\n    for (let i = 0; i < path.length - 1; i++) {\n      const dc = path[i + 1].c - path[i].c, dr = path[i + 1].r - path[i].r;\n      dirs.push(dc === 1 ? 0 : dr === 1 ? 1 : dc === -1 ? 2 : 3);\n    }\n    L.packages.push({ c: path[0].c, r: path[0].r, colour: colourOf[k] });\n    for (let i = 0; i < path.length; i++) {\n      const q = path[i];\n      if (i === path.length - 1) { grid[q.r][q.c] = { t: \"destination\", colour: colourOf[k] }; continue; }\n      const turn = i > 0 && dirs[i] !== dirs[i - 1];\n      const through = i > 0 && !turn && rng() < p.pThrough;\n      if (turn || through) {\n        const cell = { t: \"junction\", sol: dirs[i], dir: dirs[i], incoming: dirs[i - 1], owner: k };\n        grid[q.r][q.c] = cell; L.junctions.push({ c: q.c, r: q.r, cell: cell });\n      } else {\n        grid[q.r][q.c] = { t: \"conveyor\", dir: dirs[i], owner: k };\n      }\n    }\n  });\n\n  // 3) branches: wrong exits from junctions, leading to dead ends or decoy destinations\n  let decoysLeft = p.decoys;\n  for (const jn of L.junctions.slice()) {\n    const cell = jn.cell;\n    for (let d = 0; d < 4; d++) {\n      if (d === cell.sol) continue;\n      if (rng() > p.pBranch) continue;\n      let nc = jn.c + DX[d], nr = jn.r + DY[d];\n      if (!inb(nc, nr) || grid[nr][nc]) continue;\n      const len = 1 + rng.int(3);\n      const made = [];\n      let c = nc, r = nr;\n      while (made.length < len && inb(c, r) && !grid[r][c]) { made.push([c, r]); c += DX[d]; r += DY[d]; }\n      if (!made.length) continue;\n      const end = made[made.length - 1];\n      const makeDecoy = decoysLeft > 0 && rng() < 0.55 && made.length >= 1;\n      made.forEach((q, i) => {\n        if (i === made.length - 1 && makeDecoy) {\n          let col = rng.pick(palette); if (col === colourOf[cell.owner]) col = (col + 1) % 6;\n          grid[q[1]][q[0]] = { t: \"destination\", colour: col, decoy: true }; decoysLeft--;\n        } else grid[q[1]][q[0]] = { t: \"conveyor\", dir: d, owner: -1, decoy: true };\n      });\n    }\n  }\n\n  // 4) obstacles in free cells\n  const freeCells = [];\n  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) if (!grid[r][c]) freeCells.push([c, r]);\n  const nObs = Math.min(p.obstacles, Math.floor(freeCells.length * 0.4));\n  for (let i = 0; i < nObs; i++) { const k = rng.int(freeCells.length); const q = freeCells.splice(k, 1)[0]; grid[q[1]][q[0]] = { t: \"obstacle\", kind: rng.int(3) }; }\n\n  // 5) coins on straight route conveyors\n  const coinSpots = [];\n  paths.forEach((path) => path.forEach((q, i) => { const g = grid[q.r][q.c]; if (i > 0 && g.t === \"conveyor\") coinSpots.push(g); }));\n  for (let i = 0; i < p.coins && coinSpots.length; i++) { const k = rng.int(coinSpots.length); coinSpots.splice(k, 1)[0].coin = true; }\n\n  // 6) scramble junctions (never solved for the player at the start, except rare traps)\n  let minTaps = 0;\n  for (const jn of L.junctions) {\n    const sol = jn.cell.sol;\n    let init = rng.int(4);\n    if (init === sol && !(rng() < p.keepSolved)) init = (sol + 1 + rng.int(3)) % 4;\n    jn.cell.dir = init;\n    minTaps += (sol - init + 4) % 4;\n  }\n  if (minTaps < 1) return null;\n  L.minTaps = minTaps;\n  L.tapLimit = p.tapSlack === null ? null : minTaps + p.tapSlack;\n  L.hint = \"\";\n  return L;\n}\n\nff.makeLevel = function (n) {\n  n = Math.max(1, Math.min(cfg.TOTAL_LEVELS, Math.floor(n)));\n  if (n === 1) return level1();\n  const p = paramsFor(n);\n  for (let k = 0; k < 400; k++) {\n    // after many failures, relax (fewer packages) so a level is always produced\n    const pp = k < 150 ? p : Object.assign({}, p, { np: Math.max(1, p.np - Math.floor((k - 100) / 100)) });\n    const L = tryGenerate(n, n * 7919 + k * 104729, pp);\n    if (!L) continue;\n    const res = ff.simulate(L);\n    if (res.win) continue;                       // must NOT be solved at the start\n    // verify the intended solution really works\n    const saved = L.junctions.map((j) => j.cell.dir);\n    L.junctions.forEach((j) => { j.cell.dir = j.cell.sol; });\n    const sol = ff.simulate(L);\n    L.junctions.forEach((j, i) => { j.cell.dir = saved[i]; });\n    if (!sol.win) continue;\n    L.attempts = k + 1;\n    return L;\n  }\n  throw new Error(\"Could not generate level \" + n);\n};\n\n// ---------- Route simulator: where does each package go with the CURRENT tile directions? ----------\n// Returns routes (list of [c,r] per package), how each ended, coins picked and win/lose.\nff.simulate = function (L) {\n  const routes = [], ends = [], coinsHit = [];\n  let win = true, failReason = \"\";\n  L.packages.forEach((pk, idx) => {\n    let c = pk.c, r = pk.r; const cells = [[c, r]]; const seen = {}; seen[r * L.cols + c] = 1;\n    let end = \"\";\n    for (let guard = 0; guard < 200; guard++) {\n      const cell = L.grid[r][c];\n      if (!cell || cell.t === \"reserved\" || cell.t === \"obstacle\") { end = \"dead\"; break; }\n      if (cell.t === \"destination\") { end = cell.colour === pk.colour ? \"dest\" : \"wrong\"; break; }\n      const d = cell.dir; const nc = c + DX[d], nr = r + DY[d];\n      if (nc < 0 || nc >= L.cols || nr < 0 || nr >= L.rows) { cells.push([nc, nr]); end = \"edge\"; break; }\n      if (L.grid[nr][nc] && L.grid[nr][nc].t === \"obstacle\") { cells.push([nc, nr]); end = \"blocked\"; break; }\n      cells.push([nc, nr]); c = nc; r = nr;\n      if (seen[r * L.cols + c]) { end = \"loop\"; break; }\n      seen[r * L.cols + c] = 1;\n    }\n    if (!end) end = \"loop\";\n    routes.push(cells); ends.push(end);\n    if (end !== \"dest\") { win = false; if (!failReason) failReason = end; }\n  });\n  return { routes: routes, ends: ends, win: win, failReason: failReason };\n};\n\nff.endMessage = (end) => ({\n  dead: \"Dead end! The package had nowhere to go.\",\n  edge: \"Oh no! The package fell off the belt.\",\n  blocked: \"Crash! Something is blocking the belt.\",\n  loop: \"Going in circles! Check your junctions.\",\n  wrong: \"Wrong destination for that colour!\",\n}[end] || \"Not quite right!\");\n",
+          "parameterObjects": "",
+          "useStrict": true,
+          "eventsSheetExpanded": true
+        },
+        {
+          "type": "BuiltinCommonInstructions::JsCode",
+          "disabled": false,
+          "folded": false,
+          "inlineCode": "// ============================================================\n// FACTORY FLOW - EVENT 2: GRAPHICS TOOLKIT\n// Everything is drawn with GDevelop Shape Painter objects, so the whole look\n// (gradients, gears, glossy buttons, stars, particles) needs no image files.\n// ============================================================\nif (!runtimeScene.ff) runtimeScene.ff = {};\nconst ff = runtimeScene.ff;\nif (ff.defGfx) return;\nff.defGfx = true;\n\nconst g = ff.g = {};\nconst clamp = g.clamp = (v, a, b) => Math.max(a, Math.min(b, v));\ng.lerp = (a, b, t) => a + (b - a) * t;\ng.mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];\ng.col = (c, m, add) => {\n  m = m === undefined ? 1 : m; add = add || 0;\n  return Math.round(clamp(c[0] * m + add, 0, 255)) + \";\" + Math.round(clamp(c[1] * m + add, 0, 255)) + \";\" + Math.round(clamp(c[2] * m + add, 0, 255));\n};\ng.shade = (c, m) => [clamp(c[0] * m, 0, 255), clamp(c[1] * m, 0, 255), clamp(c[2] * m, 0, 255)];\ng.tint = (c, t) => g.mix(c, [255, 255, 255], t);\n\n// ---------- Easing ----------\ng.ease = {\n  outCubic: (t) => 1 - Math.pow(1 - clamp(t, 0, 1), 3),\n  inOutSine: (t) => -(Math.cos(Math.PI * clamp(t, 0, 1)) - 1) / 2,\n  outBack: (t) => { t = clamp(t, 0, 1); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); },\n};\n\n// ---------- Basic drawing (d = a Shape Painter object) ----------\ng.fill = (d, c, a) => { d.setFillColor(g.col(c)); d.setFillOpacity(a === undefined ? 255 : a); d.setOutlineSize(0); };\ng.rrect = (d, x, y, w, h, r, c, a) => { g.fill(d, c, a); d.drawRoundedRectangle(x, y, x + w, y + h, Math.min(r, w / 2, h / 2)); };\ng.rect = (d, x, y, w, h, c, a) => { g.fill(d, c, a); d.drawRectangle(x, y, x + w, y + h); };\ng.circle = (d, x, y, r, c, a) => { g.fill(d, c, a); d.drawCircle(x, y, Math.max(0.5, r)); };\ng.ring = (d, x, y, r, w, c, a) => {\n  d.setFillOpacity(0); d.setOutlineSize(w); d.setOutlineColor(g.col(c)); d.setOutlineOpacity(a === undefined ? 255 : a);\n  d.drawCircle(x, y, Math.max(0.5, r)); d.setOutlineSize(0);\n};\ng.rrectLine = (d, x, y, w, h, r, lw, c, a) => {\n  d.setFillOpacity(0); d.setOutlineSize(lw); d.setOutlineColor(g.col(c)); d.setOutlineOpacity(a === undefined ? 255 : a);\n  d.drawRoundedRectangle(x, y, x + w, y + h, Math.min(r, w / 2, h / 2)); d.setOutlineSize(0);\n};\ng.poly = (d, pts, c, a) => {\n  g.fill(d, c, a); d.beginFillPath(pts[0][0], pts[0][1]);\n  for (let i = 1; i < pts.length; i++) d.drawPathLineTo(pts[i][0], pts[i][1]);\n  d.closePath(); d.endFillPath();\n};\ng.star = (d, x, y, pts, R, r, rot, c, a) => { g.fill(d, c, a); d.drawStar(x, y, pts, R, r, rot || 0); };\n\n// Vertical gradient made from thin bands\ng.vgrad = (d, x, y, w, h, top, bot, bands) => {\n  for (let i = 0; i < bands; i++) {\n    const c = g.mix(top, bot, i / (bands - 1));\n    g.rect(d, x, y + (h * i) / bands, w, h / bands + 1.5, c, 255);\n  }\n};\n\n// Glossy 3D button: shadow, dark edge, body, shine\ng.button = (d, x, y, w, h, base, pressed, enabled) => {\n  const c = enabled === false ? [150, 156, 170] : base;\n  const off = pressed ? 2 : 0, depth = pressed ? 3 : 8;\n  const r = Math.min(26, h / 2);\n  g.rrect(d, x, y + depth + 4, w, h, r, [0, 0, 0], 70);                       // drop shadow\n  g.rrect(d, x, y + depth + off, w, h, r, g.shade(c, 0.6), 255);               // bottom edge\n  g.rrect(d, x, y + off, w, h, r, g.shade(c, 0.88), 255);                      // outline body\n  g.rrect(d, x + 4, y + 4 + off, w - 8, h - 8, Math.max(4, r - 4), c, 255);   // main face\n  g.rrect(d, x + 10, y + 8 + off, w - 20, (h - 16) * 0.42, Math.max(4, r - 10), g.tint(c, 0.55), 150); // shine\n};\n\n// Rotated rectangle / arrow / chevron helpers\ng.rotPts = (cx, cy, pts, ang) => {\n  const a = (ang * Math.PI) / 180, ca = Math.cos(a), sa = Math.sin(a);\n  return pts.map((p) => [cx + p[0] * ca - p[1] * sa, cy + p[0] * sa + p[1] * ca]);\n};\ng.arrow = (d, cx, cy, s, ang, c, a) => {   // arrow pointing right at angle 0\n  g.poly(d, g.rotPts(cx, cy, [[s, 0], [0.1 * s, -0.85 * s], [0.1 * s, -0.38 * s], [-s, -0.38 * s], [-s, 0.38 * s], [0.1 * s, 0.38 * s], [0.1 * s, 0.85 * s]], ang), c, a);\n};\ng.chevron = (d, cx, cy, s, ang, c, a) => {\n  g.poly(d, g.rotPts(cx, cy, [[s * 0.5, 0], [-s * 0.15, -s * 0.7], [-s * 0.55, -s * 0.7], [0.1 * s, 0], [-s * 0.55, s * 0.7], [-s * 0.15, s * 0.7]], ang), c, a);\n};\ng.gear = (d, cx, cy, R, teeth, rot, c, a) => {\n  g.star(d, cx, cy, teeth, R, R * 0.8, rot, c, a);\n  g.circle(d, cx, cy, R * 0.62, g.shade(c, 0.85), a);\n  g.circle(d, cx, cy, R * 0.22, g.shade(c, 0.6), a);\n};\n\n// Colour symbols so colour is never the only clue (helps colour-blind players)\ng.symbol = (d, kind, x, y, s, c, a) => {\n  if (kind === \"circle\") g.circle(d, x, y, s, c, a);\n  else if (kind === \"square\") g.rrect(d, x - s, y - s, s * 2, s * 2, s * 0.3, c, a);\n  else if (kind === \"triangle\") g.poly(d, [[x, y - s * 1.1], [x + s * 1.05, y + s * 0.8], [x - s * 1.05, y + s * 0.8]], c, a);\n  else if (kind === \"diamond\") g.poly(d, [[x, y - s * 1.2], [x + s, y], [x, y + s * 1.2], [x - s, y]], c, a);\n  else if (kind === \"star\") g.star(d, x, y, 5, s * 1.2, s * 0.55, -18, c, a);\n  else { g.fill(d, c, a); d.drawRegularPolygon(x, y, 6, s * 1.1, 0); }\n};\n// Badge = white disc with a coloured symbol\ng.badge = (d, colourId, x, y, s, alpha) => {\n  const col = ff.PALETTE[colourId % ff.PALETTE.length];\n  g.circle(d, x, y + s * 0.12, s * 1.12, [0, 0, 0], Math.round(70 * (alpha === undefined ? 1 : alpha / 255)));\n  g.circle(d, x, y, s * 1.12, [255, 255, 255], alpha);\n  g.circle(d, x, y, s * 0.92, g.shade(col, 0.7), alpha);\n  g.symbol(d, ff.SYMBOLS[colourId % ff.SYMBOLS.length], x, y, s * 0.5, [255, 255, 255], alpha);\n};\ng.bigStar = (d, x, y, R, filled, rot) => {\n  g.star(d, x, y + R * 0.08, 5, R, R * 0.5, rot || -18, [0, 0, 0], filled ? 70 : 40);\n  g.star(d, x, y, 5, R, R * 0.5, rot || -18, filled ? [255, 196, 36] : [110, 120, 150], 255);\n  if (filled) g.star(d, x - R * 0.06, y - R * 0.08, 5, R * 0.6, R * 0.3, rot || -18, [255, 240, 150], 200);\n};\n\n// ---------- Particles ----------\nconst fx = ff.fx = { list: [] };\nfx.burst = (x, y, n, colors, o) => {\n  o = o || {};\n  for (let i = 0; i < n && fx.list.length < 450; i++) {\n    const a = (o.angle === undefined ? Math.random() * Math.PI * 2 : o.angle + (Math.random() - 0.5) * (o.spread || 1));\n    const sp = (o.speed || 300) * (0.35 + Math.random() * 0.8);\n    const life = (o.life || 0.9) * (0.6 + Math.random() * 0.7);\n    fx.list.push({\n      x: x, y: y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - (o.up || 0), g: o.gravity === undefined ? 700 : o.gravity,\n      life: life, max: life, size: (o.size || 9) * (0.6 + Math.random() * 0.8), rot: Math.random() * 360, vr: (Math.random() - 0.5) * 720,\n      c: colors[Math.floor(Math.random() * colors.length)], type: o.type || \"conf\",\n    });\n  }\n};\nfx.update = (dt) => {\n  for (let i = fx.list.length - 1; i >= 0; i--) {\n    const p = fx.list[i]; p.life -= dt;\n    if (p.life <= 0) { fx.list.splice(i, 1); continue; }\n    p.vy += p.g * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.rot += p.vr * dt;\n    p.vx *= 1 - Math.min(1, 0.9 * dt);\n  }\n};\nfx.draw = (d) => {\n  for (const p of fx.list) {\n    const a = Math.round(clamp((p.life / p.max) * 1.8, 0, 1) * 255);\n    if (p.type === \"dot\") g.circle(d, p.x, p.y, p.size * (0.4 + 0.6 * p.life / p.max), p.c, a);\n    else if (p.type === \"spark\") g.star(d, p.x, p.y, 4, p.size, p.size * 0.35, p.rot, p.c, a);\n    else g.poly(d, g.rotPts(p.x, p.y, [[-p.size, -p.size * 0.55], [p.size, -p.size * 0.55], [p.size, p.size * 0.55], [-p.size, p.size * 0.55]], p.rot), p.c, a);\n  }\n};\n",
+          "parameterObjects": "",
+          "useStrict": true,
+          "eventsSheetExpanded": true
+        },
+        {
+          "type": "BuiltinCommonInstructions::JsCode",
+          "disabled": false,
+          "folded": false,
+          "inlineCode": "// ============================================================\n// FACTORY FLOW - EVENT 3: CORE (objects, save data, buttons, Home + Level Select screens)\n// ============================================================\nif (!runtimeScene.ff) runtimeScene.ff = {};\nconst ff = runtimeScene.ff;\nif (ff.defCore) return;\nff.defCore = true;\nconst g = ff.g, cfg = ff.cfg, clamp = g.clamp;\nconst game = runtimeScene.getGame();\n\nconst rt = ff.rt = {\n  W: game.getGameResolutionWidth(), H: game.getGameResolutionHeight(), time: 0, screen: \"\",\n  groups: { screen: [], play: [], panel: [] }, btns: [], modal: null, floats: [], toast: null,\n  shake: 0, tpl: {}, gfx: {}, save: null, page: 0, bgKey: \"\", coinShown: -1, coinText: null,\n};\nconst W = rt.W, H = rt.H;\n\n// ---------- Drawing layers (Shape Painter objects) ----------\nconst LAYERS = [[\"bg\", \"gfxBg\", 0], [\"gears\", \"gfxGears\", 1], [\"board\", \"gfxBoard\", 5], [\"over\", \"gfxOver\", 20], [\"top\", \"gfxTop\", 35], [\"fx\", \"gfxFx\", 40], [\"ui\", \"gfxUi\", 60]];\nfor (const L of LAYERS) {\n  const o = runtimeScene.createObject(L[1]);\n  if (!o) throw new Error(\"Factory Flow: missing object '\" + L[1] + \"' in the scene's object list\");\n  o.setZOrder(L[2]); o.setPosition(0, 0); o.clear(); rt.gfx[L[0]] = o;\n}\n\n// ---------- Remember your sprite sizes (relative to a 120px cell), then remove the editor copies ----------\nconst DEF = { conveyor: [119, 51], junction: [72, 57.78], destination: [72.28, 58], package: [65.12, 60] };\nfor (const n of [\"conveyor\", \"junction\", \"destination\", \"package\"]) {\n  const list = (runtimeScene.getObjects(n) || []).slice();\n  const f = list[0];\n  rt.tpl[n] = f ? [f.getWidth() / 120, f.getHeight() / 120] : [DEF[n][0] / 120, DEF[n][1] / 120];\n  for (const o of list) o.deleteFromScene(runtimeScene);\n}\n\n// ---------- Save data ----------\nfunction loadSave() {\n  let s = null;\n  try { if (typeof localStorage !== \"undefined\") { const raw = localStorage.getItem(cfg.SAVE_KEY); if (raw) s = JSON.parse(raw); } } catch (e) { s = null; }\n  if (!s || typeof s !== \"object\") s = {};\n  if (!s.stars || typeof s.stars !== \"object\") s.stars = {};\n  if (typeof s.coins !== \"number\") s.coins = cfg.START_COINS;\n  return s;\n}\nff.writeSave = () => { try { if (typeof localStorage !== \"undefined\") localStorage.setItem(cfg.SAVE_KEY, JSON.stringify(rt.save)); } catch (e) { /* storage not available */ } };\nrt.save = loadSave();\nff.starsOf = (n) => rt.save.stars[n] || 0;\nff.highest = () => { let n = 1; while (n < cfg.TOTAL_LEVELS && ff.starsOf(n) > 0) n++; return n; };\nff.unlocked = (n) => cfg.UNLOCK_ALL || n === 1 || ff.starsOf(n - 1) > 0;\n\n// ---------- Text + buttons ----------\nff.mkText = (group, str, cx, cy, size, colour, o) => {\n  o = o || {};\n  const t = runtimeScene.createObject(\"uiText\");\n  if (!t) throw new Error(\"Factory Flow: missing object 'uiText'\");\n  const w = o.w || 640;\n  t.setCharacterSize(size); t.setColor(colour || \"255;255;255\"); t.setBold(true);\n  t.setWrapping(true); t.setWrappingWidth(w); t.setTextAlignment(\"center\");\n  t.setOutline(o.outline || \"28;32;70\", o.thick === undefined ? Math.max(2, Math.round(size / 9)) : o.thick);\n  t.setText(str); t.setZOrder(o.z || 70); t.setPosition(cx - w / 2, cy - size * 0.64);\n  t._ffCx = cx; t._ffCy = cy; t._ffW = w; t._ffSize = size;\n  rt.groups[group].push(t);\n  return t;\n};\nff.moveText = (t, cx, cy) => { t.setPosition(cx - t._ffW / 2, cy - t._ffSize * 0.64); };\nff.clearGroup = (name) => { for (const o of rt.groups[name]) o.deleteFromScene(runtimeScene); rt.groups[name] = []; };\n\n// Button spec: {x,y,w,h,color,label,size,onTap,enabled,draw}\nff.addButton = (list, group, b) => {\n  b.press = 0; if (b.enabled === undefined) b.enabled = true;\n  if (b.label !== undefined && b.label !== null) b.text = ff.mkText(group, b.label, b.x + b.w / 2, b.y + b.h / 2 - 2, b.size || 44, b.textColor || \"255;255;255\", { w: Math.max(40, b.w - 10) });\n  list.push(b); return b;\n};\nff.hitButton = (list, x, y) => {\n  for (let i = list.length - 1; i >= 0; i--) { const b = list[i]; if (b.enabled !== false && x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h) return b; }\n  return null;\n};\nff.drawButtons = (d, list) => {\n  for (const b of list) {\n    if (b.hidden) continue;\n    const p = b.press > 0.02;\n    if (b.draw) b.draw(d, b, p); else g.button(d, b.x, b.y, b.w, b.h, b.color, p, b.enabled);\n    if (b.text) ff.moveText(b.text, b.x + b.w / 2, b.y + b.h / 2 - 2 + (p ? 3 : 0));\n  }\n};\n\n// ---------- Floating text + toast ----------\nff.floatText = (str, x, y, colour, size) => {\n  const t = ff.mkText(\"play\", str, x, y, size || 40, colour || \"255;236;120\", { w: 300, z: 80 });\n  rt.floats.push({ t: t, y0: y, age: 0 });\n};\nff.toast = (str) => {\n  if (rt.toast) { rt.toast.t.deleteFromScene(runtimeScene); }\n  const t = ff.mkText(\"panel\", str, W / 2, H * 0.5, 36, \"255;255;255\", { w: 600, z: 90 });\n  rt.toast = { t: t, age: 0 };\n};\nff.shakeScreen = (amount) => { rt.shake = Math.max(rt.shake, amount); };\n\n// ---------- Background (gradient + slowly turning gears) ----------\nff.drawBackground = (worldIndex) => {\n  const w = ff.WORLDS[worldIndex];\n  const key = \"w\" + worldIndex;\n  if (rt.bgKey !== key) {\n    rt.bgKey = key; rt.gfx.bg.clear();\n    g.vgrad(rt.gfx.bg, 0, 0, W, H, w.top, w.bot, 40);\n    // soft light blobs\n    g.circle(rt.gfx.bg, W * 0.85, H * 0.12, 260, g.tint(w.bot, 0.5), 60);\n    g.circle(rt.gfx.bg, W * 0.1, H * 0.7, 320, g.tint(w.top, 0.35), 45);\n  }\n  const d = rt.gfx.gears; d.clear();\n  const base = g.mix(w.top, w.bot, 0.5), t = rt.time;\n  g.gear(d, W * 0.92, H * 0.3, 150, 14, t * 14, g.shade(base, 0.82), 90);\n  g.gear(d, W * 0.06, H * 0.45, 110, 12, -t * 19, g.shade(base, 0.9), 80);\n  g.gear(d, W * 0.8, H * 0.86, 190, 16, -t * 10, g.shade(base, 0.8), 85);\n  g.gear(d, W * 0.12, H * 0.94, 120, 12, t * 17, g.shade(base, 0.88), 80);\n  g.gear(d, W * 0.5, H * 0.04, 100, 10, t * 15, g.shade(base, 0.9), 70);\n};\n\n// ---------- UI pieces drawn every frame ----------\nff.drawCoinPill = (d, x, y) => {\n  g.rrect(d, x, y + 5, 210, 70, 35, [0, 0, 0], 70);\n  g.rrect(d, x, y, 210, 70, 35, [30, 40, 90], 255);\n  g.rrect(d, x + 4, y + 4, 202, 62, 31, [52, 66, 140], 255);\n  g.circle(d, x + 36, y + 35, 25, [255, 160, 20], 255);\n  g.circle(d, x + 36, y + 35, 20, [255, 214, 70], 255);\n  g.rrect(d, x + 30, y + 22, 12, 26, 5, [255, 160, 20], 255);\n};\nff.updateCoinText = () => {\n  if (!rt.coinText) return;\n  if (rt.coinShown !== rt.save.coins) { rt.coinShown = rt.save.coins; rt.coinText.setText(String(rt.save.coins)); }\n};\nff.drawCrate = (d, x, y, s, colourId, sq) => {\n  const sx = s * (1 + (sq || 0)), sy = s * (1 - (sq || 0));\n  g.rrect(d, x - sx, y - sy + sy * 0.15, sx * 2, sy * 2, s * 0.22, [0, 0, 0], 60);\n  g.rrect(d, x - sx, y - sy, sx * 2, sy * 2, s * 0.22, [150, 96, 48], 255);\n  g.rrect(d, x - sx + s * 0.1, y - sy + s * 0.1, sx * 2 - s * 0.2, sy * 2 - s * 0.2, s * 0.16, [214, 156, 86], 255);\n  g.rect(d, x - s * 0.16, y - sy + s * 0.1, s * 0.32, sy * 2 - s * 0.2, [240, 206, 140], 255);\n  g.badge(d, colourId, x, y, s * 0.42);\n};\n\n// ================= HOME SCREEN =================\nfunction buildHome() {\n  const best = ff.highest();\n  ff.mkText(\"screen\", \"FACTORY\", W / 2, 250, 118, \"255;214;64\", { w: 700, thick: 14, outline: \"120;50;20\" });\n  ff.mkText(\"screen\", \"FLOW\", W / 2, 385, 150, \"255;255;255\", { w: 700, thick: 16, outline: \"30;80;190\" });\n  ff.mkText(\"screen\", \"Route the packages. Sort the colours!\", W / 2, 490, 30, \"255;255;255\", { w: 660, thick: 5 });\n  ff.addButton(rt.btns, \"screen\", { x: 140, y: H * 0.56, w: 440, h: 140, color: [60, 190, 90], label: \"PLAY\", size: 72, onTap: () => ff.go(\"play\", ff.highest()) });\n  ff.mkText(\"screen\", \"Level \" + best, W / 2, H * 0.56 + 175, 34, \"255;255;255\", { w: 400, thick: 6 });\n  ff.addButton(rt.btns, \"screen\", { x: 170, y: H * 0.56 + 235, w: 380, h: 100, color: [60, 140, 250], label: \"LEVELS\", size: 50, onTap: () => ff.go(\"select\") });\n  rt.coinText = ff.mkText(\"screen\", String(rt.save.coins), W - 85, 62, 36, \"255;255;255\", { w: 120, thick: 5 }); rt.coinShown = rt.save.coins;\n  ff.mkText(\"screen\", cfg.TOTAL_LEVELS + \" levels\", W / 2, H - 50, 26, \"255;255;255\", { w: 500, thick: 4 });\n}\nfunction drawHome() {\n  const d = rt.gfx.over; d.clear();\n  ff.drawCoinPill(rt.gfx.ui, W - 235, 25);\n  // animated conveyor with a crate riding along\n  const y = 620 - 40, t = rt.time;\n  g.rrect(d, -20, y - 14, W + 40, 118, 30, [0, 0, 0], 60);\n  g.rrect(d, -20, y - 20, W + 40, 118, 30, [58, 64, 84], 255);\n  g.rrect(d, -20, y - 20, W + 40, 18, 9, [96, 104, 130], 255);\n  for (let i = -1; i < 12; i++) { const cx = ((i * 70 + t * 90) % (W + 140)) - 70; g.chevron(d, cx, y + 40, 26, 0, [140, 150, 180], 255); }\n  const px = ((t * 120) % (W + 300)) - 150;\n  ff.drawCrate(d, px, y - 22 + Math.sin(t * 9) * 3, 62, 1, Math.sin(t * 9) * 0.04);\n  ff.drawCrate(d, ((t * 120 + 330) % (W + 300)) - 150, y - 22 + Math.sin(t * 9 + 1) * 3, 52, 3, 0);\n  if (Math.random() < 0.12) ff.fx.burst(px - 60, y + 55, 1, [[255, 255, 255]], { type: \"dot\", speed: 60, life: 0.5, size: 6, gravity: -40 });\n}\n\n// ================= LEVEL SELECT SCREEN =================\nconst PER_PAGE = 20, PAGES = Math.ceil(cfg.TOTAL_LEVELS / PER_PAGE);\nfunction buildSelect() {\n  const page = clamp(rt.page, 0, PAGES - 1); rt.page = page;\n  const first = page * PER_PAGE + 1;\n  const w = ff.WORLDS[ff.worldOf(first)];\n  ff.mkText(\"screen\", \"CHOOSE LEVEL\", W / 2, 150, 66, \"255;255;255\", { w: 700, thick: 10 });\n  ff.mkText(\"screen\", w.name + \"  -  \" + first + \" to \" + Math.min(cfg.TOTAL_LEVELS, first + PER_PAGE - 1), W / 2, 225, 32, \"255;255;255\", { w: 700, thick: 6 });\n  ff.addButton(rt.btns, \"screen\", { x: 25, y: 28, w: 110, h: 90, color: [240, 110, 70], label: \"<\", size: 64, onTap: () => ff.go(\"home\") });\n  rt.coinText = ff.mkText(\"screen\", String(rt.save.coins), W - 85, 62, 36, \"255;255;255\", { w: 120, thick: 5 }); rt.coinShown = rt.save.coins;\n  const bs = 116, gap = 16, x0 = (W - (5 * bs + 4 * gap)) / 2, y0 = 290, rowH = 158;\n  for (let i = 0; i < PER_PAGE; i++) {\n    const n = first + i; if (n > cfg.TOTAL_LEVELS) break;\n    const c = i % 5, r = Math.floor(i / 5);\n    const open = ff.unlocked(n), st = ff.starsOf(n);\n    const base = st > 0 ? [60, 190, 90] : (open ? ff.WORLDS[ff.worldOf(n)].accent : [150, 156, 172]);\n    const btn = { x: x0 + c * (bs + gap), y: y0 + r * rowH, w: bs, h: bs, color: base, label: String(n), size: 44, enabled: true, level: n, stars: st, open: open,\n      textColor: open ? \"255;255;255\" : \"225;228;240\",\n      onTap: () => { if (open) ff.go(\"play\", n); else ff.toast(\"Finish level \" + (n - 1) + \" first!\"); },\n      draw: (d, b, p) => {\n        g.button(d, b.x, b.y, b.w, b.h, b.color, p, b.open);\n        for (let s = 0; s < 3; s++) g.bigStar(d, b.x + b.w / 2 + (s - 1) * 36, b.y + b.h + 26, 15, s < b.stars, 0);\n        if (!b.open) { g.rrect(d, b.x + b.w - 40, b.y + b.h - 38, 28, 24, 6, [70, 76, 100], 255); g.ring(d, b.x + b.w - 26, b.y + b.h - 40, 8, 4, [70, 76, 100], 255); }\n      } };\n    ff.addButton(rt.btns, \"screen\", btn);\n  }\n  const ny = y0 + 4 * rowH + 20;\n  ff.addButton(rt.btns, \"screen\", { x: 40, y: ny, w: 150, h: 100, color: [60, 140, 250], label: \"<\", size: 64, enabled: page > 0, onTap: () => { rt.page = page - 1; ff.go(\"select\"); } });\n  ff.addButton(rt.btns, \"screen\", { x: W - 190, y: ny, w: 150, h: 100, color: [60, 140, 250], label: \">\", size: 64, enabled: page < PAGES - 1, onTap: () => { rt.page = page + 1; ff.go(\"select\"); } });\n  ff.mkText(\"screen\", \"Page \" + (page + 1) + \" / \" + PAGES, W / 2, ny + 50, 34, \"255;255;255\", { w: 340, thick: 6 });\n  ff.addButton(rt.btns, \"screen\", { x: 40, y: ny + 125, w: 300, h: 90, color: [150, 100, 240], label: \"<< WORLD\", size: 38, enabled: page >= 5, onTap: () => { rt.page = Math.floor(page / 5 - (page % 5 === 0 ? 1 : 0)) * 5; ff.go(\"select\"); } });\n  ff.addButton(rt.btns, \"screen\", { x: W - 340, y: ny + 125, w: 300, h: 90, color: [150, 100, 240], label: \"WORLD >>\", size: 38, enabled: page < PAGES - 5, onTap: () => { rt.page = (Math.floor(page / 5) + 1) * 5; ff.go(\"select\"); } });\n}\nfunction drawSelect() { ff.drawCoinPill(rt.gfx.ui, W - 235, 25); rt.gfx.over.clear(); }\n\n// ================= SCREEN SWITCHING =================\nff.go = (screen, arg) => {\n  if (ff.leavePlay && rt.screen === \"play\") ff.leavePlay();\n  ff.clearGroup(\"screen\"); ff.clearGroup(\"play\"); ff.clearGroup(\"panel\");\n  rt.btns = []; rt.modal = null; rt.toast = null; rt.floats = []; rt.coinText = null; rt.coinShown = -1;\n  rt.gfx.board.clear(); rt.gfx.over.clear(); rt.gfx.top.clear(); ff.fx.list.length = 0;\n  rt.screen = screen;\n  if (screen === \"home\") { rt.bgKey = \"\"; buildHome(); }\n  else if (screen === \"select\") {\n    if (typeof arg === \"number\") rt.page = arg;\n    buildSelect();\n  } else if (screen === \"play\") { ff.buildPlay(arg); }\n};\nff.drawScreen = () => {\n  if (rt.screen === \"home\") { ff.drawBackground(ff.worldOf(Math.min(cfg.TOTAL_LEVELS, ff.highest()))); drawHome(); }\n  else if (rt.screen === \"select\") { ff.drawBackground(ff.worldOf(rt.page * PER_PAGE + 1)); drawSelect(); }\n};\n\nff.go(\"home\");\n",
+          "parameterObjects": "",
+          "useStrict": true,
+          "eventsSheetExpanded": true
+        },
+        {
+          "type": "BuiltinCommonInstructions::JsCode",
+          "disabled": false,
+          "folded": false,
+          "inlineCode": "// ============================================================\n// FACTORY FLOW - EVENT 4: PLAY SCREEN (board, planning, running, results)\n// ============================================================\nif (!runtimeScene.ff) runtimeScene.ff = {};\nconst ff = runtimeScene.ff;\nif (ff.defPlay) return;\nff.defPlay = true;\nconst g = ff.g, cfg = ff.cfg, rt = ff.rt, fx = ff.fx, clamp = g.clamp;\nconst W = rt.W, H = rt.H, DX = ff.DX, DY = ff.DY;\nconst WHITE = [255, 255, 255];\n\nconst centerOf = (P, c, r) => [P.bx + (c + 0.5) * P.cell, P.by + (r + 0.5) * P.cell];\nconst dirOf = (cell) => ((Math.round(cell.dir) % 4) + 4) % 4;\n\nfunction newSprite(P, name, z) {\n  const o = runtimeScene.createObject(name);\n  if (!o) throw new Error(\"Factory Flow: missing object '\" + name + \"'\");\n  o.setZOrder(z); P.sprites.push(o); return o;\n}\nfunction sizeSprite(P, o, name, cx, cy, k) {\n  const w = rt.tpl[name][0] * P.cell * k, h = rt.tpl[name][1] * P.cell * k;\n  o.setWidth(Math.max(1, w)); o.setHeight(Math.max(1, h)); o.setPosition(cx - w / 2, cy - h / 2);\n}\n\n// ---------- Static board art (drawn once per level) ----------\nfunction drawBoardStatic(P) {\n  const d = rt.gfx.board; d.clear();\n  const w = ff.WORLDS[P.world], L = P.L, cell = P.cell;\n  const x = P.bx - 16, y = P.by - 16, bw = cell * L.cols + 32, bh = cell * L.rows + 32;\n  g.rrect(d, x, y + 12, bw, bh, 34, [0, 0, 0], 80);\n  g.rrect(d, x, y, bw, bh, 34, g.shade(w.board, 0.55), 255);\n  g.rrect(d, x + 5, y + 5, bw - 10, bh - 10, 30, w.board, 255);\n  for (let r = 0; r < L.rows; r++) for (let c = 0; c < L.cols; c++) {\n    const light = (r + c) % 2 === 0;\n    g.rrect(d, P.bx + c * cell + 3, P.by + r * cell + 3, cell - 6, cell - 6, cell * 0.14, g.shade(w.board, light ? 1.28 : 1.12), 255);\n  }\n  // lanes under belts + pads under destinations + obstacles\n  for (let r = 0; r < L.rows; r++) for (let c = 0; c < L.cols; c++) {\n    const cellObj = L.grid[r][c]; if (!cellObj) continue;\n    const cx = P.bx + (c + 0.5) * cell, cy = P.by + (r + 0.5) * cell;\n    if (cellObj.t === \"conveyor\" || cellObj.t === \"junction\") g.rrect(d, cx - cell * 0.46, cy - cell * 0.46, cell * 0.92, cell * 0.92, cell * 0.16, [20, 24, 44], 120);\n    if (cellObj.t === \"destination\") {\n      const col = ff.PALETTE[cellObj.colour % 6];\n      g.circle(d, cx, cy + 4, cell * 0.44, [0, 0, 0], 70);\n      g.circle(d, cx, cy, cell * 0.44, g.shade(col, 0.75), 255);\n      g.circle(d, cx, cy, cell * 0.36, col, 255);\n      g.ring(d, cx, cy, cell * 0.4, 3, g.tint(col, 0.6), 200);\n    }\n    if (cellObj.t === \"obstacle\") {\n      const k = cellObj.kind, s = cell * 0.34;\n      g.circle(d, cx, cy + s * 0.5, s * 1.1, [0, 0, 0], 70);\n      if (k === 0) { g.circle(d, cx, cy, s, [128, 134, 150], 255); g.circle(d, cx - s * 0.25, cy - s * 0.25, s * 0.55, [176, 182, 198], 255); }\n      else if (k === 1) { g.rrect(d, cx - s * 0.8, cy - s, s * 1.6, s * 2, s * 0.35, [206, 70, 60], 255); g.rect(d, cx - s * 0.8, cy - s * 0.45, s * 1.6, s * 0.22, [255, 220, 120], 255); g.rect(d, cx - s * 0.8, cy + s * 0.3, s * 1.6, s * 0.22, [255, 220, 120], 255); }\n      else { ff.drawCrate(d, cx, cy, s * 0.95, 1, 0); }\n    }\n  }\n}\n\n// ---------- Build a level ----------\nff.buildPlay = function (n) {\n  n = clamp(Math.floor(n), 1, cfg.TOTAL_LEVELS);\n  const L = ff.makeLevel(n);\n  const availW = W - 40, top = 215, bottom = H - 330, availH = bottom - top;\n  const cell = Math.floor(clamp(Math.min(availW / L.cols, availH / L.rows), 64, 128));\n  const P = rt.play = {\n    n: n, L: L, world: L.world, cell: cell, bx: (W - cell * L.cols) / 2, by: top + (availH - cell * L.rows) / 2,\n    phase: \"plan\", taps: 0, t: 0, tiles: [], pkgs: [], sprites: [], hintT: 0, hintTile: null, run: null, panelT: -1, panelWin: false,\n    collected: 0, tapsShown: -1, initDirs: [], result: null, delay: 0,\n  };\n  // tiles\n  for (let r = 0; r < L.rows; r++) for (let c = 0; c < L.cols; c++) {\n    const co = L.grid[r][c]; if (!co) continue;\n    const ctr = centerOf(P, c, r);\n    if (co.t === \"obstacle\") continue;\n    const name = co.t, z = name === \"conveyor\" ? 10 : name === \"junction\" ? 11 : 12;\n    const spr = newSprite(P, name, z);\n    const tile = { cell: co, c: c, r: r, cx: ctr[0], cy: ctr[1], name: name, spr: spr, ang: dirOf(co) * 90, angT: dirOf(co) * 90, vel: 0, delay: (c + r) * 0.035 + Math.random() * 0.05 };\n    if (name === \"conveyor\") spr.setAngle(dirOf(co) * 90);\n    sizeSprite(P, spr, name, ctr[0], ctr[1], 0.001);\n    P.tiles.push(tile);\n    if (co.t === \"junction\") P.initDirs.push({ tile: tile, dir: dirOf(co) });\n  }\n  // packages\n  L.packages.forEach((pk, i) => {\n    const ctr = centerOf(P, pk.c, pk.r);\n    const spr = newSprite(P, \"package\", 30);\n    sizeSprite(P, spr, \"package\", ctr[0], ctr[1], 0.001);\n    P.pkgs.push({ spr: spr, colour: pk.colour, c: pk.c, r: pk.r, x: ctr[0], y: ctr[1], k: 1, alpha: 255, state: \"wait\", route: null, end: \"\", phase: i * 0.7, delay: 0.25 + i * 0.06 });\n  });\n  drawBoardStatic(P);\n\n  // HUD\n  const G = \"play\";\n  ff.mkText(G, \"LEVEL \" + n, W / 2, 62, 54, \"255;255;255\", { w: 360, thick: 9 });\n  ff.mkText(G, ff.WORLDS[P.world].name, W / 2, 112, 26, \"255;255;255\", { w: 400, thick: 5 });\n  const hintStr = L.hint || (n <= 6 ? \"Match each package to its colour symbol!\" : \"\");\n  P.hintText = ff.mkText(G, hintStr, W / 2, 168, 28, \"255;255;255\", { w: 660, thick: 6 });\n  rt.coinText = ff.mkText(G, String(rt.save.coins), W - 85, 62, 36, \"255;255;255\", { w: 120, thick: 5 }); rt.coinShown = rt.save.coins;\n  P.tapsText = ff.mkText(G, \"\", 230, H - 285, 40, \"255;255;255\", { w: 400, thick: 7 });\n  ff.addButton(rt.btns, G, { x: 25, y: 28, w: 110, h: 90, color: [240, 110, 70], label: \"<\", size: 64, onTap: () => ff.go(\"select\", Math.floor((n - 1) / 20)) });\n  P.btnReset = ff.addButton(rt.btns, G, { x: 30, y: H - 215, w: 170, h: 110, color: [60, 140, 250], label: \"RESET\", size: 34, onTap: () => ff.resetPlay() });\n  P.btnGo = ff.addButton(rt.btns, G, { x: 225, y: H - 225, w: 270, h: 130, color: [60, 190, 90], label: \"GO!\", size: 68, onTap: () => ff.startRun() });\n  P.btnHint = ff.addButton(rt.btns, G, { x: 520, y: H - 215, w: 170, h: 110, color: [255, 170, 40], label: \"HINT\", size: 34, onTap: () => ff.useHint() });\n  P.hintCost = ff.mkText(G, \"-\" + cfg.HINT_COST, 605, H - 98, 24, \"255;255;255\", { w: 160, thick: 4 });\n};\n\nff.leavePlay = function () {\n  const P = rt.play; if (!P) return;\n  for (const o of P.sprites) o.deleteFromScene(runtimeScene);\n  rt.play = null;\n  const layer = runtimeScene.getLayer(\"\"); if (layer) { layer.setCameraX(W / 2); layer.setCameraY(H / 2); }\n};\n\n// ---------- Player actions ----------\nff.tapJunction = function (tile) {\n  const P = rt.play; if (!P || P.phase !== \"plan\") return;\n  const lim = P.L.tapLimit;\n  if (lim !== null && P.taps >= lim) { ff.toast(\"No taps left! Press RESET.\"); ff.shakeScreen(6); return; }\n  tile.cell.dir = (dirOf(tile.cell) + 1) % 4; tile.angT += 90; P.taps++;\n  fx.burst(tile.cx, tile.cy, 6, [g.tint(ff.WORLDS[P.world].accent, 0.4), WHITE], { type: \"dot\", speed: 150, life: 0.35, size: 6, gravity: 0 });\n};\nff.resetPlay = function () {\n  const P = rt.play; if (!P) return;\n  if (P.phase === \"win\" || P.phase === \"fail\") return;\n  if (P.phase === \"run\") ff.abortRun();\n  for (const j of P.initDirs) { j.tile.cell.dir = j.dir; j.tile.angT = j.dir * 90 + 360 * Math.round((j.tile.ang - j.dir * 90) / 360); }\n  P.taps = 0; P.hintT = 0;\n};\nff.useHint = function () {\n  const P = rt.play; if (!P || P.phase !== \"plan\") return;\n  const wrong = P.tiles.find((t) => t.name === \"junction\" && dirOf(t.cell) !== t.cell.sol);\n  if (!wrong) { ff.toast(\"Everything looks right. Press GO!\"); return; }\n  if (rt.save.coins < cfg.HINT_COST) { ff.toast(\"Not enough coins for a hint.\"); return; }\n  rt.save.coins -= cfg.HINT_COST; ff.writeSave();\n  P.hintTile = wrong; P.hintT = 3.2;\n};\nff.abortRun = function () {\n  const P = rt.play; if (!P) return;\n  P.run = null; P.phase = \"plan\";\n  P.pkgs.forEach((pk) => { const s = P.L.packages[P.pkgs.indexOf(pk)]; const ctr = centerOf(P, s.c, s.r); pk.x = ctr[0]; pk.y = ctr[1]; pk.k = 1; pk.alpha = 255; pk.state = \"wait\"; pk.route = null; });\n  P.tiles.forEach((t) => { t.cell.coinGot = false; });\n  P.collected = 0;\n};\nff.startRun = function () {\n  const P = rt.play; if (!P || P.phase !== \"plan\") return;\n  const res = ff.simulate(P.L);\n  P.run = { t: 0, res: res };\n  P.pkgs.forEach((pk, i) => { pk.route = res.routes[i]; pk.end = res.ends[i]; pk.state = \"move\"; pk.k = 1; pk.t = 0; });\n  P.phase = \"run\"; P.hintT = 0;\n};\n\n// ---------- Results ----------\nfunction finishLevel(win, why) {\n  const P = rt.play;\n  P.phase = win ? \"win\" : \"fail\"; P.delay = win ? 1.1 : 0.9; P.reason = why; P.panelWin = win;\n  if (win) {\n    const L = P.L; const st = P.taps <= L.minTaps ? 3 : P.taps <= L.minTaps + 2 ? 2 : 1;\n    const old = ff.starsOf(P.n);\n    P.stars = st; P.reward = 0;\n    if (st > old) { P.reward = P.collected * 2 + (st - old) * 5; rt.save.stars[P.n] = st; rt.save.coins += P.reward; ff.writeSave(); }\n    for (let i = 0; i < 6; i++) fx.burst(120 + i * 95, 330, 14, ff.PALETTE.map((c) => c), { speed: 520, life: 1.6, size: 11, up: 300, angle: Math.PI / 2, spread: 1.6 });\n  } else { ff.shakeScreen(16); }\n}\nfunction showPanel() {\n  const P = rt.play, win = P.panelWin; P.panelT = 0;\n  P.hintText.setText(\"\");\n  const px = 70, pw = W - 140, ph = 700, py = Math.round(H * 0.5 - ph / 2 - 20);\n  P.panel = { x: px, y: py, w: pw, h: ph };\n  rt.modal = [];\n  const G = \"panel\";\n  P.tapsText.hide(true);\n  ff.mkText(G, win ? \"LEVEL COMPLETE!\" : \"OH NO!\", W / 2, py + 62, win ? 58 : 76, win ? \"255;236;120\" : \"255;190;180\", { w: pw - 30, thick: 10, outline: win ? \"150;80;20\" : \"130;30;50\" });\n  if (win) {\n    ff.mkText(G, \"Taps used: \" + P.taps + \"   (best: \" + P.L.minTaps + \")\", W / 2, py + 330, 30, \"255;255;255\", { w: pw - 40, thick: 5 });\n    ff.mkText(G, P.reward > 0 ? \"+\" + P.reward + \" coins\" : \"Already earned\", W / 2, py + 380, 38, \"255;220;80\", { w: pw - 40, thick: 6 });\n    const last = P.n >= cfg.TOTAL_LEVELS;\n    ff.addButton(rt.modal, G, { x: px + 60, y: py + 440, w: pw - 120, h: 120, color: [60, 190, 90], label: last ? \"LEVELS\" : \"NEXT\", size: 62, onTap: () => (last ? ff.go(\"select\", Math.floor((P.n - 1) / 20)) : ff.go(\"play\", P.n + 1)) });\n  } else {\n    ff.mkText(G, ff.endMessage(P.reason), W / 2, py + 250, 38, \"255;255;255\", { w: pw - 70, thick: 6 });\n    ff.addButton(rt.modal, G, { x: px + 60, y: py + 440, w: pw - 120, h: 120, color: [60, 190, 90], label: \"TRY AGAIN\", size: 54, onTap: () => ff.go(\"play\", P.n) });\n  }\n  ff.addButton(rt.modal, G, { x: px + 60, y: py + 580, w: (pw - 140) / 2, h: 90, color: [60, 140, 250], label: \"RETRY\", size: 34, onTap: () => ff.go(\"play\", P.n) });\n  ff.addButton(rt.modal, G, { x: px + 80 + (pw - 140) / 2, y: py + 580, w: (pw - 140) / 2, h: 90, color: [240, 110, 70], label: \"LEVELS\", size: 34, onTap: () => ff.go(\"select\", Math.floor((P.n - 1) / 20)) });\n}\n\n// ---------- Per-frame update ----------\nff.updatePlay = function (dt) {\n  const P = rt.play; if (!P) return;\n  P.t += dt;\n  // tiles pop in, junction arrows spring to their new angle\n  for (const t of P.tiles) {\n    const k = g.ease.outBack((P.t - t.delay) / 0.45);\n    if (P.t - t.delay < 0.6) sizeSprite(P, t.spr, t.name, t.cx, t.cy, Math.max(0.001, k));\n    if (t.name === \"junction\") {\n      const acc = (t.angT - t.ang) * 170 - t.vel * 17; t.vel += acc * dt; t.ang += t.vel * dt;\n    }\n  }\n  const stepLen = P.cell;\n  // packages\n  P.pkgs.forEach((pk) => {\n    if (pk.state === \"wait\") {\n      const kk = g.ease.outBack((P.t - pk.delay) / 0.5);\n      const bob = Math.sin(rt.time * 3 + pk.phase) * 3;\n      sizeSprite(P, pk.spr, \"package\", pk.x, pk.y + bob, Math.max(0.001, kk));\n    }\n  });\n  if (P.phase === \"run\") runStep(P, dt);\n  if (P.hintT > 0) { P.hintT -= dt; if (P.hintT <= 0) P.hintTile = null; }\n  // taps text + button states\n  if (P.tapsShown !== P.taps || P.phase === \"plan\") {\n    const lim = P.L.tapLimit;\n    const s = \"TAPS \" + P.taps + (lim !== null ? \" / \" + lim : \"\");\n    if (P.tapsShown !== s) { P.tapsShown = s; P.tapsText.setText(s); }\n  }\n  P.btnGo.enabled = P.phase === \"plan\" && !rt.modal;\n  P.btnHint.enabled = P.phase === \"plan\" && !rt.modal;\n  P.btnReset.enabled = (P.phase === \"plan\" || P.phase === \"run\") && !rt.modal;\n  P.hintCost.hide(!!rt.modal);\n  if ((P.phase === \"win\" || P.phase === \"fail\") && !rt.modal) { P.delay -= dt; if (P.delay <= 0) showPanel(); }\n  if (rt.modal) P.panelT += dt;\n};\n\nfunction runStep(P, dt) {\n  const run = P.run; run.t += dt;\n  const STEP = cfg.STEP_SECONDS; let delivered = 0;\n  P.pkgs.forEach((pk, i) => {\n    if (pk.state === \"deliver\") {\n      pk.t += dt; pk.k = Math.max(0.001, 1 - pk.t / 0.3); sizeSprite(P, pk.spr, \"package\", pk.x, pk.y, pk.k);\n      if (pk.t >= 0.3) { pk.state = \"done\"; pk.spr.hide(true); }\n    }\n    if (pk.state === \"done\" || pk.state === \"deliver\") { delivered++; return; }\n    if (pk.state !== \"move\") return;\n    const route = pk.route, segs = route.length - 1;\n    const limit = pk.end === \"blocked\" ? segs - 1 + 0.45 : segs;\n    const s = Math.min(run.t / STEP, limit);\n    let idx = Math.floor(s), frac = s - idx;\n    if (idx >= segs) { idx = Math.max(0, segs - 1); frac = segs > 0 ? 1 : 0; }\n    const a = route[idx], b = route[Math.min(idx + 1, route.length - 1)];\n    const ca = centerOf(P, a[0], a[1]), cb = centerOf(P, b[0], b[1]);\n    pk.x = ca[0] + (cb[0] - ca[0]) * frac; pk.y = ca[1] + (cb[1] - ca[1]) * frac;\n    let k = 1;\n    if (pk.end === \"edge\" && idx >= segs - 1) k = Math.max(0.15, 1 - frac * 0.85);\n    const bob = -Math.abs(Math.sin(s * Math.PI)) * P.cell * 0.04;\n    sizeSprite(P, pk.spr, \"package\", pk.x, pk.y + bob, k);\n    // coins\n    for (let q = 1; q <= Math.floor(s) && q < route.length; q++) {\n      const co = P.L.grid[route[q][1]] && P.L.grid[route[q][1]][route[q][0]];\n      if (co && co.coin && !co.coinGot) {\n        co.coinGot = true; P.collected++;\n        const cc = centerOf(P, route[q][0], route[q][1]);\n        fx.burst(cc[0], cc[1], 10, [[255, 214, 70], [255, 250, 190]], { type: \"spark\", speed: 260, life: 0.6, size: 10, gravity: 200 });\n        ff.floatText(\"+1\", cc[0], cc[1] - 20, \"255;236;120\", 40);\n      }\n    }\n    if (run.t / STEP >= limit) {\n      if (pk.end === \"dest\") {\n        pk.state = \"deliver\"; pk.t = 0;\n        fx.burst(pk.x, pk.y, 22, [ff.PALETTE[pk.colour % 6], [255, 255, 255], [255, 236, 120]], { type: \"spark\", speed: 380, life: 0.8, size: 12, gravity: 300 });\n      } else {\n        pk.state = \"failed\";\n        fx.burst(pk.x, pk.y, 24, [[255, 90, 90], [255, 200, 120], [255, 255, 255]], { type: \"dot\", speed: 360, life: 0.7, size: 11, gravity: 400 });\n        finishLevel(false, pk.end);\n      }\n    }\n  });\n  if (P.phase === \"run\" && P.pkgs.every((p) => p.state === \"deliver\" || p.state === \"done\")) finishLevel(true, \"\");\n}\n\n// ---------- Per-frame drawing ----------\nff.drawPlay = function () {\n  const P = rt.play; if (!P) return;\n  ff.drawBackground(P.world);\n  const d = rt.gfx.over, top = rt.gfx.top, ui = rt.gfx.ui; d.clear(); top.clear();\n  const cell = P.cell, T = rt.time, w = ff.WORLDS[P.world];\n  // belts: moving chevrons show the direction of travel\n  const off = (T * cell * 0.8) % cell;\n  for (const t of P.tiles) {\n    const k = clamp((P.t - t.delay - 0.2) / 0.3, 0, 1); if (k <= 0) continue;\n    if (t.name === \"conveyor\") {\n      const dd = dirOf(t.cell), ax = DX[dd], ay = DY[dd];\n      for (let q = 0; q < 2; q++) {\n        const u = ((off + q * cell / 2) % cell) - cell / 2;\n        const edge = 1 - Math.abs(u) / (cell / 2);\n        g.chevron(d, t.cx + ax * u, t.cy + ay * u, cell * 0.13, dd * 90, [255, 255, 255], Math.round(190 * edge * k));\n      }\n      if (t.cell.coin && !t.cell.coinGot) {\n        const by = t.cy - 1 + Math.sin(T * 4 + t.c) * 3;\n        g.circle(d, t.cx, by + 3, cell * 0.17, [0, 0, 0], 70);\n        g.circle(d, t.cx, by, cell * 0.17, [255, 160, 20], 255);\n        g.circle(d, t.cx, by, cell * 0.125, [255, 214, 70], 255);\n        g.rrect(d, t.cx - cell * 0.03, by - cell * 0.07, cell * 0.06, cell * 0.14, 3, [255, 160, 20], 255);\n      }\n    } else if (t.name === \"junction\") {\n      const pulse = P.phase === \"plan\" ? 0.5 + 0.5 * Math.sin(T * 4 + t.c * 0.7) : 0;\n      if (P.phase === \"plan\") g.ring(d, t.cx, t.cy, cell * 0.43 + pulse * 3, 4, w.accent, Math.round(110 + 110 * pulse));\n      g.arrow(d, t.cx, t.cy + 2, cell * 0.2, t.ang, [20, 24, 50], Math.round(170 * k));\n      g.arrow(d, t.cx, t.cy, cell * 0.185, t.ang, [255, 255, 255], Math.round(255 * k));\n      if (P.hintTile === t) {\n        const sa = t.cell.sol * 90, hp = 0.5 + 0.5 * Math.sin(T * 9);\n        g.ring(d, t.cx, t.cy, cell * 0.5 + hp * 5, 6, [60, 230, 120], 230);\n        g.arrow(d, t.cx + DX[t.cell.sol] * cell * 0.36, t.cy + DY[t.cell.sol] * cell * 0.36, cell * 0.16, sa, [60, 230, 120], 255);\n      }\n    } else if (t.name === \"destination\") {\n      g.badge(d, t.cell.colour, t.cx + cell * 0.26, t.cy - cell * 0.28, cell * 0.14, Math.round(255 * k));\n    }\n  }\n  // packages: halo below, symbol badge above\n  P.pkgs.forEach((pk) => {\n    if (pk.state === \"done\") return;\n    const col = ff.PALETTE[pk.colour % 6];\n    g.circle(d, pk.x, pk.y + cell * 0.04, cell * 0.3 * pk.k, g.shade(col, 0.8), 150);\n    g.ring(d, pk.x, pk.y + cell * 0.04, cell * 0.31 * pk.k, 4, col, 230);\n    g.badge(top, pk.colour, pk.x + cell * 0.22 * pk.k, pk.y - cell * 0.24 * pk.k, cell * 0.13 * pk.k);\n  });\n  // fx\n  rt.gfx.fx.clear(); fx.draw(rt.gfx.fx);\n  // UI\n  ui.clear(); ff.drawCoinPill(ui, W - 235, 25);\n  const lim = P.L.tapLimit, tapsLeft = lim === null ? 99 : lim - P.taps;\n  const potential = P.taps <= P.L.minTaps ? 3 : P.taps <= P.L.minTaps + 2 ? 2 : 1;\n  for (let s = 0; s < 3; s++) g.bigStar(ui, W - 215 + s * 62, H - 283, 24, s < potential, 0);\n  g.rrect(ui, 30, H - 335, W - 60, 6, 3, [255, 255, 255], 70);\n  ff.drawButtons(ui, rt.btns);\n  if (rt.modal) drawPanel(P, ui);\n};\nfunction drawPanel(P, ui) {\n  const t = P.panelT, pn = P.panel, k = g.ease.outBack(t / 0.4);\n  g.rect(ui, 0, 0, W, H, [10, 12, 34], Math.round(170 * Math.min(1, t / 0.25)));\n  const cy = pn.y + pn.h / 2, hh = pn.h * k / 2, wh = pn.w * k / 2;\n  if (k > 0.02) {\n    g.rrect(ui, W / 2 - wh, cy - hh + 14, wh * 2, hh * 2, 40, [0, 0, 0], 90);\n    g.rrect(ui, W / 2 - wh, cy - hh, wh * 2, hh * 2, 40, [30, 40, 100], 255);\n    g.rrect(ui, W / 2 - wh + 8, cy - hh + 8, wh * 2 - 16, hh * 2 - 16, 34, [70, 90, 190], 255);\n    g.rrect(ui, W / 2 - wh + 22, cy - hh + 22, wh * 2 - 44, hh * 2 - 44, 26, [96, 120, 225], 255);\n    g.rrect(ui, W / 2 - wh + 22, cy - hh + 22, wh * 2 - 44, (hh * 2 - 44) * 0.14, 20, [150, 175, 255], 120);\n  }\n  if (P.panelWin) {\n    for (let s = 0; s < 3; s++) {\n      const st = clamp((t - 0.35 - s * 0.28) / 0.4, 0, 1), sc = g.ease.outBack(st);\n      if (st > 0) g.bigStar(ui, W / 2 + (s - 1) * 150, pn.y + 200 - (s === 1 ? 24 : 0), 66 * sc, s < P.stars, (1 - st) * 40 - 18);\n      else g.bigStar(ui, W / 2 + (s - 1) * 150, pn.y + 200 - (s === 1 ? 24 : 0), 38, false, -18);\n    }\n  } else {\n    // sad crate\n    ff.drawCrate(ui, W / 2, pn.y + 160, 62, 1, 0);\n  }\n  ff.drawButtons(ui, rt.modal);\n}\n",
+          "parameterObjects": "",
+          "useStrict": true,
+          "eventsSheetExpanded": true
+        },
+        {
+          "type": "BuiltinCommonInstructions::JsCode",
+          "disabled": false,
+          "folded": false,
+          "inlineCode": "// ============================================================\n// FACTORY FLOW - EVENT 5: FRAME LOOP (touch input, update, draw) - runs every frame\n// ============================================================\nconst ff = runtimeScene.ff;\nif (!ff || !ff.defPlay || !ff.rt) return;\nconst rt = ff.rt, g = ff.g, W = rt.W, H = rt.H;\nconst dt = Math.min(Math.max(runtimeScene.getElapsedTime() / 1000, 0), 0.05);   // lag spikes can never skip tiles\nrt.time += dt;\n\n// ---------- Touch / mouse ----------\nconst input = gdjs.evtTools.input;\nif (input.hasAnyTouchOrMouseStarted(runtimeScene)) {\n  const id = input.getStartedTouchOrMouseIdentifier(runtimeScene, 0);\n  const x = input.getTouchX(runtimeScene, id, \"\", 0), y = input.getTouchY(runtimeScene, id, \"\", 0);\n  const b = ff.hitButton(rt.modal || rt.btns, x, y);\n  if (b) { b.press = 1; b.onTap(); }\n  else if (rt.screen === \"play\" && rt.play && rt.play.phase === \"plan\" && !rt.modal) {\n    const P = rt.play, half = P.cell / 2;\n    const tile = P.tiles.find((t) => t.name === \"junction\" && Math.abs(x - t.cx) <= half && Math.abs(y - t.cy) <= half);\n    if (tile) ff.tapJunction(tile);\n  }\n}\n\n// ---------- Update ----------\nfor (const b of rt.btns) if (b.press > 0) b.press = Math.max(0, b.press - dt * 6);\nif (rt.modal) for (const b of rt.modal) if (b.press > 0) b.press = Math.max(0, b.press - dt * 6);\nff.fx.update(dt);\nfor (let i = rt.floats.length - 1; i >= 0; i--) {\n  const f = rt.floats[i]; f.age += dt;\n  f.t.setPosition(f.t._ffCx - f.t._ffW / 2, f.y0 - f.age * 90 - f.t._ffSize * 0.64);\n  f.t.setOpacity(Math.max(0, 255 * (1 - f.age / 0.9)));\n  if (f.age >= 0.9) { f.t.deleteFromScene(runtimeScene); const k = rt.groups.play.indexOf(f.t); if (k >= 0) rt.groups.play.splice(k, 1); rt.floats.splice(i, 1); }\n}\nif (rt.toast) {\n  rt.toast.age += dt; rt.toast.t.setOpacity(Math.max(0, Math.min(255, 255 * (1.6 - rt.toast.age) * 2)));\n  if (rt.toast.age >= 1.6) { rt.toast.t.deleteFromScene(runtimeScene); const k = rt.groups.panel.indexOf(rt.toast.t); if (k >= 0) rt.groups.panel.splice(k, 1); rt.toast = null; }\n}\nif (rt.screen === \"play\") ff.updatePlay(dt);\n\n// ---------- Screen shake ----------\nconst layer = runtimeScene.getLayer(\"\");\nif (layer) {\n  if (rt.shake > 0.2) {\n    layer.setCameraX(W / 2 + (Math.random() - 0.5) * rt.shake * 2); layer.setCameraY(H / 2 + (Math.random() - 0.5) * rt.shake * 2);\n    rt.shake *= Math.exp(-dt * 8);\n  } else if (rt.shake !== 0) { rt.shake = 0; layer.setCameraX(W / 2); layer.setCameraY(H / 2); }\n}\n\n// ---------- Draw ----------\nrt.gfx.ui.clear(); rt.gfx.fx.clear();\nif (rt.screen === \"play\") ff.drawPlay();\nelse { ff.drawScreen(); ff.drawButtons(rt.gfx.ui, rt.btns); ff.fx.draw(rt.gfx.fx); }\nff.updateCoinText();\n",
+          "parameterObjects": "",
+          "useStrict": true,
+          "eventsSheetExpanded": true
+        }
+      ],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Animation",
+          "type": "AnimatableCapability::AnimatableBehavior"
+        },
+        {
+          "name": "Effect",
+          "type": "EffectCapability::EffectBehavior"
+        },
+        {
+          "name": "Flippable",
+          "type": "FlippableCapability::FlippableBehavior"
+        },
+        {
+          "name": "Opacity",
+          "type": "OpacityCapability::OpacityBehavior"
+        },
+        {
+          "name": "Resizable",
+          "type": "ResizableCapability::ResizableBehavior"
+        },
+        {
+          "name": "Scale",
+          "type": "ScalableCapability::ScalableBehavior"
+        }
+      ]
+    }
+  ],
+  "layoutsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "itemName": "game"
+      }
+    ]
+  },
+  "externalEvents": [],
+  "externalEventsFolderStructure": {
+    "folderName": "__ROOT"
+  },
+  "testsFolderStructure": {
+    "folderName": "__ROOT"
+  },
+  "eventsFunctionsExtensions": [],
+  "externalLayouts": [],
+  "externalLayoutsFolderStructure": {
+    "folderName": "__ROOT"
+  }
+}
