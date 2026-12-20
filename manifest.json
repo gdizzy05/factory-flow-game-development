@@ -1,0 +1,76 @@
+{
+ "note": "Build-time checksums. SHA-256 is for humans/tools; the game checks CRC-32 inside each pack. Packs must be rebuilt in order from level 1001.",
+ "packs": [
+  {
+   "file": "ff_pack_selftest.json",
+   "first": 1,
+   "count": 10,
+   "bytes": 1703,
+   "sha256": "c445d50e6cafdf577b49b47c50319f59a8ea08be7d5a8e2d91bc0944c4bcdcdf"
+  },
+  {
+   "file": "ff_pack_0000.json",
+   "first": 1001,
+   "count": 100,
+   "crc32": "44f3e5bf",
+   "bytes": 79922,
+   "sha256": "e4658a34c5822d4dfd4ce6595cdbdfab7874c809f152f7b6f8118f6c612d3f71"
+  },
+  {
+   "file": "ff_pack_0001.json",
+   "first": 1101,
+   "count": 100,
+   "crc32": "bec01ef2",
+   "bytes": 80681,
+   "sha256": "6ed0a4e16836cf33d82df336df5ef78d304ac1dac520d1dbd8f01c31d803690d"
+  },
+  {
+   "file": "ff_pack_0002.json",
+   "first": 1201,
+   "count": 100,
+   "crc32": "dd87287d",
+   "bytes": 81299,
+   "sha256": "4dffe92bf0fa49ff1b6eb040aad16d0afa215b4f8283db99157070d15958e549"
+  },
+  {
+   "file": "ff_pack_0003.json",
+   "first": 1301,
+   "count": 100,
+   "crc32": "00c568fa",
+   "bytes": 81610,
+   "sha256": "2ee2284498bdc2ecd9295e23ba219afb49f90c1d3c83316bdf7985a02cfdc1ea"
+  },
+  {
+   "file": "ff_pack_0004.json",
+   "first": 1401,
+   "count": 100,
+   "crc32": "1b4947e7",
+   "bytes": 82826,
+   "sha256": "42467247145ea62c612ba3f82c684228a613c3a4bb19466f0030839803e2726d"
+  },
+  {
+   "file": "ff_pack_0005.json",
+   "first": 1501,
+   "count": 100,
+   "crc32": "2be4b09f",
+   "bytes": 83694,
+   "sha256": "f5b7422b8af1329e3d18bedfc6383a712b557876cbceebbd33e9558584d0c837"
+  },
+  {
+   "file": "ff_pack_0006.json",
+   "first": 1601,
+   "count": 100,
+   "crc32": "51a2fce7",
+   "bytes": 83956,
+   "sha256": "cedb6c3ed38c629b986d7163bdd8b56fba424ccdae838fc626cb51fbf18bc4a4"
+  },
+  {
+   "file": "ff_pack_0007.json",
+   "first": 1701,
+   "count": 100,
+   "crc32": "3b05dec1",
+   "bytes": 84489,
+   "sha256": "246641b425963d03f09b1e58e52778b423bf30a022652dd79a55c200852c91e2"
+  }
+ ]
+}

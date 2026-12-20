@@ -1,0 +1,86 @@
+{
+ "ff_sfx_tap": {
+  "kind": "sfx",
+  "seconds": 0.07
+ },
+ "ff_sfx_confirm": {
+  "kind": "sfx",
+  "seconds": 0.26
+ },
+ "ff_sfx_back": {
+  "kind": "sfx",
+  "seconds": 0.14
+ },
+ "ff_sfx_page": {
+  "kind": "sfx",
+  "seconds": 0.14
+ },
+ "ff_sfx_denied": {
+  "kind": "sfx",
+  "seconds": 0.3
+ },
+ "ff_sfx_junction": {
+  "kind": "sfx",
+  "seconds": 0.1
+ },
+ "ff_sfx_reset": {
+  "kind": "sfx",
+  "seconds": 0.3
+ },
+ "ff_sfx_hint": {
+  "kind": "sfx",
+  "seconds": 0.55
+ },
+ "ff_sfx_go": {
+  "kind": "sfx",
+  "seconds": 0.38
+ },
+ "ff_sfx_coin": {
+  "kind": "sfx",
+  "seconds": 0.2
+ },
+ "ff_sfx_deliver": {
+  "kind": "sfx",
+  "seconds": 0.45
+ },
+ "ff_sfx_wrong": {
+  "kind": "sfx",
+  "seconds": 0.55
+ },
+ "ff_sfx_win_burst": {
+  "kind": "sfx",
+  "seconds": 0.6
+ },
+ "ff_sfx_win_jingle": {
+  "kind": "sfx",
+  "seconds": 1.8
+ },
+ "ff_sfx_star": {
+  "kind": "sfx",
+  "seconds": 0.42
+ },
+ "ff_sfx_reward": {
+  "kind": "sfx",
+  "seconds": 0.8
+ },
+ "ff_sfx_lose": {
+  "kind": "sfx",
+  "seconds": 1.15
+ },
+ "ff_sfx_level_start": {
+  "kind": "sfx",
+  "seconds": 0.34
+ },
+ "ff_loop_belt": {
+  "kind": "loop",
+  "seconds": 1.0
+ },
+ "ff_music_menu": {
+  "kind": "music",
+  "seconds": 30.0
+ },
+ "ff_music_play": {
+  "kind": "music",
+  "seconds": 32.0
+ }
+}
